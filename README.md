@@ -6,24 +6,6 @@
 
 ---
 
-## 📌 이 문서 읽는 법 (표기 규칙)
-
-| 표시 | 의미 |
-|---|---|
-| ✏️ **[직접 입력]** | 작업하면서 **본인 정보·결과물로 바꿔야 하는 곳**입니다. (이메일, 자기소개, URL 등) |
-| 📸 **[스크린샷]** | 작업 중/후에 **캡처한 이미지를 넣어야 하는 곳**입니다. |
-| ✅ **확인** | 그 단계가 끝났을 때 브라우저에서 반드시 확인할 항목입니다. 모두 통과해야 다음 단계로 넘어가세요. |
-| 💡 | 왜 이렇게 작성했는지에 대한 설명입니다. (발표/면접 대비용) |
-
-이 문서는 두 부분으로 되어 있습니다.
-
-- **Part 1. 프로젝트 소개** — 제출용 README 내용 (프로젝트 설명, 사용 기술, 배포 URL, 스크린샷, 개념 설명)
-- **Part 2. 단계별 개발 가이드** — Step 0부터 순서대로 따라 하면 동일한 완성본이 나옵니다.
-
-> 💡 이 파일을 그대로 저장소의 `README.md`로 사용하면 됩니다. 모든 ✏️ / 📸 표시를 채우면 제출용 README가 완성됩니다.
-
----
-
 ## 📑 목차
 
 - [Part 1. 프로젝트 소개](#part-1-프로젝트-소개)
@@ -61,18 +43,14 @@
 
 | 항목 | 주소 |
 |---|---|
-| 🌐 배포 사이트 (GitHub Pages) | ✏️ **[직접 입력]** `https://brzslv.github.io/portfolio/` ← Step 13 완료 후 실제 주소로 확인·수정 |
-| 📁 GitHub 저장소 | ✏️ **[직접 입력]** `https://github.com/brzslv/portfolio` ← Step 13 완료 후 실제 주소로 확인·수정 |
-| 🔗 Projects 섹션 데이터 출처 | `https://api.github.com/users/김동은/repos` |
+| 🌐 배포 사이트 (GitHub Pages) | `https://brzslv.github.io/codyportfolio/` |
+| 📁 GitHub 저장소 | `https://github.com/dukimi/Codyssey1-1_portfolio` |
 
-> 학교 프로젝트 과제 규정에 따라 **본 계정이 아닌 부계정 `brzslv`** 로 저장소를 만들고 GitHub Pages에 배포했습니다. (Projects 섹션은 본 계정 `김동은`의 저장소 목록을 불러옵니다.)
-> 부계정 연결 과정은 [2-5. 배포 과정 (brzslv 계정)](#2-5-배포-과정-brzslv-계정)에 스크린샷으로 첨부했습니다.
+> 학교에서 현재 진행중인 과제로 인해 **본 계정이 아닌 부계정 `brzslv`** 로 GitHub Pages에 배포.
 
 ---
 
 ## 2. 스크린샷
-
-> 📸 **[스크린샷]** Step 14에서 캡처한 이미지를 `images/screenshots/` 폴더에 아래 파일명 그대로 저장하면 자동으로 표시됩니다.
 
 ### 2-1. 데스크톱 (1280px 이상)
 
@@ -88,9 +66,9 @@
 
 ### 2-3. Projects 상태 UI
 
-| 로딩 | 성공 + 필터 | 에러 | 빈 상태 |
-|---|---|---|---|
-| ![로딩 상태](images/screenshots/state-loading.png) | ![성공 상태](images/screenshots/state-success.png) | ![에러 상태](images/screenshots/state-error.png) | ![빈 상태](images/screenshots/state-empty.png) |
+| 로딩 | 필터 | 
+|---|---|
+| ![로딩 상태](images/screenshots/state-loading.png) | ![성공 상태](images/screenshots/state-success.png) |
 
 ### 2-4. 폼 유효성 검사
 
@@ -114,10 +92,9 @@
 | 스타일 | **CSS3** | CSS 변수(`:root`, `[data-theme="dark"]`), Flexbox, Grid(`auto-fit` + `minmax`), 미디어 쿼리(모바일 퍼스트), `transition`, `@keyframes` |
 | 스크립트 | **JavaScript (ES6+)** | `const`/`let`, 화살표 함수, 템플릿 리터럴, 구조분해 할당, 전개 연산자, `map`/`filter`/`forEach`, `fetch` + `async`/`await`, `try`/`catch` |
 | Web API | DOM, `localStorage`, `IntersectionObserver`, `matchMedia` | 상태 저장, 스크롤 애니메이션, 시스템 다크 모드 감지 |
-| 외부 API | GitHub REST API | `GET /users/김동은/repos` |
 | 폰트/아이콘 | Pretendard (jsDelivr CDN), Devicon (jsDelivr CDN) | 한글 웹폰트, 기술 스택 아이콘 |
 | 배포 | GitHub Pages | `brzslv` 계정, `main` 브랜치 `/ (root)` |
-| (선택) 폼 전송 | Formspree | 실제 이메일 전송 (주소 미입력 시 데모 모드) |
+| 폼 전송 | Formspree | 문의 시 실제로 이메일 전송 |
 
 ---
 
@@ -141,7 +118,7 @@
 | 보너스 | 시스템 다크 모드 감지 (`prefers-color-scheme`) | `js/theme.js` |
 | 보너스 | Formspree 실제 이메일 전송 | `js/form.js` |
 
-### 4-2. 기준값 (과제에서 "README에 명시"하라고 한 값)
+### 4-2. 기준값
 
 | 항목 | 기준값 | 코드 위치 |
 |---|---|---|
@@ -151,8 +128,6 @@
 | 반응형 브레이크포인트 | **768px**(태블릿), **1024px**(데스크톱) | `css/style.css` [4-14], [4-15] |
 | 다크 모드 저장 키 | `localStorage`의 `portfolio-theme` (`"light"` / `"dark"`) | `js/theme.js` → `THEME_STORAGE_KEY` |
 | 메시지 최소 길이 | 10자 | `js/form.js` → `MESSAGE_MIN_LENGTH` |
-
-> 💡 기준값을 바꾸면 이 표도 반드시 같이 수정하세요.
 
 ---
 
@@ -175,8 +150,8 @@ portfolio/
 └── images/
     ├── logo-mark.svg     # 로고 + 파비콘
     ├── icon-mail.svg     # 메일 아이콘
-    ├── profile.jpg       # 프로필 사진 (✏️ 본인 사진)
-    └── screenshots/      # README용 스크린샷 (📸)
+    ├── profile.jpg       # 프로필 사진
+    └── screenshots/      # README용 스크린샷
 ```
 
 > 💡 **JS를 기능별 파일로 나눈 이유**: 파일 하나 = 기능 하나 = 상태 하나. React에서 컴포넌트마다 자기 상태를 갖는 구조와 같은 감각을 미리 익히기 위해서입니다. 모든 파일은 `defer`로 연결되어 **적힌 순서대로** 실행되고, 마지막의 `main.js`가 각 기능의 `init` 함수를 호출합니다.
@@ -270,8 +245,6 @@ flowchart LR
 ---
 
 ## 8. 핵심 개념 설명
-
-> 과제의 "~를 설명할 수 있다" 항목에 대한 답변입니다. 발표·면접 때 이 내용을 바탕으로 설명하세요.
 
 ### 8-1. HTML 시맨틱 태그를 왜 쓰는가, 어떤 기준으로 구조를 설계했는가
 
@@ -429,8 +402,6 @@ toggleButton.addEventListener('click', () => {
 
 # Part 2. 단계별 개발 가이드
 
-> 아래 Step을 **순서대로** 진행하세요. 각 Step의 코드는 **전체를 복사해서** 붙여 넣으면 됩니다. 각 Step 끝의 ✅ 확인 항목을 통과한 뒤 다음으로 넘어가세요.
-
 ## Step 0. 준비물
 
 | 준비물 | 설명 |
@@ -442,7 +413,7 @@ toggleButton.addEventListener('click', () => {
 | GitHub 부계정 **brzslv** | 배포용 계정 (본 계정 사용 불가) |
 | 프로필 사진 1장 | 정사각형 권장 (400×400px 이상, `.jpg`) |
 
-> 💡 HTML 파일을 더블클릭(`file://`)으로 열어도 대부분 동작하지만, 실제 배포 환경과 같게 테스트하려면 **반드시 Live Server(`http://127.0.0.1:5500`)로 여세요.**
+> 💡 HTML 파일을 더블클릭(`file://`)으로 열어도 대부분 동작하지만, 실제 배포 환경과 같게 테스트하려면 **Live Server(`http://127.0.0.1:5500`)로 여는게 좋습니다.**
 
 ---
 
@@ -495,8 +466,6 @@ touch index.html css/style.css js/{theme,navigation,scroll,typing,projects,form,
 - 정사각형이 아니어도 CSS(`aspect-ratio: 1/1; object-fit: cover`)가 정사각형으로 잘라 줍니다.
 - `.png`라면 이름을 바꾸지 말고 HTML의 `src="images/profile.jpg"`를 `profile.png`로 수정하세요.
 - ⚠️ GitHub Pages는 **대소문자를 구분**합니다. `Profile.JPG`로 저장하면 로컬에선 보여도 배포 후엔 깨집니다.
-
-> 기술 스택 아이콘(HTML5, CSS3 등)은 [Devicon](https://devicon.dev/) CDN 이미지를 사용하므로 따로 다운로드하지 않아도 됩니다.
 
 ✅ **확인**: `images` 폴더에 `logo-mark.svg`, `icon-mail.svg`, `profile.jpg` 3개가 있다. `logo-mark.svg`를 Chrome으로 드래그하면 파란 사각형에 흰 "D"가 보인다.
 
@@ -814,14 +783,14 @@ touch index.html css/style.css js/{theme,navigation,scroll,typing,projects,form,
 </html>
 ```
 
-### 3-1. ✏️ [직접 입력] 내 정보로 바꾸기
+### 3-1. 내 정보
 
 | 바꿀 곳 | 찾을 텍스트 | 방법 |
 |---|---|---|
 | 이메일 (5곳) | `dongen9222@gmail.com` | VS Code `Ctrl + Shift + H`(전체 바꾸기)로 본인 이메일로 한 번에 변경 |
-| 자기소개 | About 섹션 `✏️` 주석 아래 `<p>` 3개 | 나의 이야기로 수정 |
-| 한 줄 소개 | Hero 섹션 `hero__desc` | 수정 |
-| About 정보 | `<dl class="about__info">` 안의 `<dd>` | 수정 |
+| 자기소개 | About 섹션 `✏️` 주석 아래 `<p>` 3개 | 나의 이야기로 수정 완료 |
+| 한 줄 소개 | Hero 섹션 `hero__desc` | 수정 완료 |
+| About 정보 | `<dl class="about__info">` 안의 `<dd>` | 수정 완료 |
 | 기술 스택 | Skills 섹션 `<li class="skill-item">` | 아이콘 주소는 [devicon.dev](https://devicon.dev/)에서 `icons/이름/이름-original.svg` 형식으로 찾기. **`alt`는 꼭 함께 작성** |
 
 ### 3-2. 💡 구조 설명
@@ -2107,11 +2076,11 @@ section[id] {
 ```
 
 ✅ **확인** (F12 → 디바이스 툴바 `Ctrl + Shift + M`으로 폭을 바꿔 가며)
-- [ ] **390px(모바일)**: 메뉴 글자는 안 보이고, 오른쪽 위에 🌙 버튼과 햄버거(≡)가 보인다.
-- [ ] **800px(태블릿)**: 햄버거가 사라지고 About / Skills / Projects / Contact 메뉴가 가로로 보인다. About이 사진–글 가로 배치가 된다.
-- [ ] **1280px(데스크톱)**: Hero 제목이 매우 커지고, Skills 카드가 3열이 된다.
-- [ ] 버튼에 마우스를 올리면 살짝 위로 뜨고 색이 부드럽게 바뀐다.
-- [ ] 섹션 제목·카드가 안 보이는 것은 정상 (Step 7 이후 해결).
+- [O] **390px(모바일)**: 메뉴 글자는 안 보이고, 오른쪽 위에 🌙 버튼과 햄버거(≡)가 보인다.
+- [O] **800px(태블릿)**: 햄버거가 사라지고 About / Skills / Projects / Contact 메뉴가 가로로 보인다. About이 사진–글 가로 배치가 된다.
+- [O] **1280px(데스크톱)**: Hero 제목이 매우 커지고, Skills 카드가 3열이 된다.
+- [O] 버튼에 마우스를 올리면 살짝 위로 뜨고 색이 부드럽게 바뀐다.
+- [O] 섹션 제목·카드가 안 보이는 것은 정상 (Step 7 이후 해결).
 
 ---
 
@@ -2870,21 +2839,14 @@ const initContactForm = () => {
 
 ### 10-1. (보너스) Formspree로 실제 이메일 받기
 
-> 하지 않아도 폼은 "데모 모드"로 성공 메시지까지 정상 동작합니다.
-
-1. [formspree.io](https://formspree.io) 가입 (✏️ 본인 이메일)
+1. [formspree.io](https://formspree.io) 가입
 2. **+ New Form** → 이름 `portfolio` → 생성
 3. 화면에 나온 Endpoint(`https://formspree.io/f/xxxxxxxx`) 복사
 4. `js/form.js` 상단을 수정:
    ```js
-   const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xxxxxxxx'; // ✏️ [직접 입력] 본인 주소
+   const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xxxxxxxx';
    ```
 5. 배포 후 사이트에서 폼을 제출 → 처음 1회는 Formspree가 보낸 **확인 메일**의 링크를 눌러 활성화 → 이후 제출부터 메일 도착
-
-📸 **[스크린샷]** (보너스 했을 경우) 받은 메일함 화면을 `images/screenshots/formspree-mail.png`로 저장하고 아래 줄을 README [2-4]에 추가:
-```md
-![Formspree 수신 메일](images/screenshots/formspree-mail.png)
-```
 
 ---
 
@@ -2915,7 +2877,7 @@ initApp();
 ```
 
 > 💡 `defer` 스크립트는 HTML 파싱이 끝난 뒤 **`<head>`에 적힌 순서대로** 실행됩니다. 그래서 `main.js`가 실행될 때는 ① DOM이 전부 준비되어 있고 ② 앞 파일들의 함수(`initTheme` 등)가 모두 정의되어 있습니다. `DOMContentLoaded`를 따로 기다릴 필요가 없는 이유입니다.
-> ⚠️ 각 파일의 최상위 변수·함수 이름은 **서로 겹치면 안 됩니다.** (`const`를 같은 이름으로 두 번 선언하면 SyntaxError) 그래서 `themeState`, `navState`, `projectState`처럼 기능 이름을 붙였습니다.
+> ⚠️ 각 파일의 최상위 변수, 함수 이름은 **서로 겹치면 안 됩니다.** (`const`를 같은 이름으로 두 번 선언하면 SyntaxError) 그래서 `themeState`, `navState`, `projectState`처럼 기능 이름을 붙였습니다.
 
 ✅ **확인**: Live Server 페이지를 새로고침하고 F12 → Console에 **빨간 에러가 하나도 없다.**
 
@@ -2967,16 +2929,14 @@ Live Server(`http://127.0.0.1:5500`)에서 아래를 모두 확인하세요.
 
 ---
 
-## Step 13. GitHub(brzslv) 업로드 & GitHub Pages 배포
+## Step 13. GitHub 업로드 & GitHub Pages 배포
 
-> ⚠️ 진행중인 학교 과제로 인해 **본 계정(dukimi) 연결 불가**. **부계정(brzslv)**로 진행.
+> ⚠️ 진행중인 학교 과제로 인해 **본 계정(dukimi) 연결 불가**. **과제 업로드는 본계정(dukimi)**, 호스팅은 **부계정(brzslv)**로 진행.
 
 ### 13-1. brzslv로 로그인
 
 1. Chrome에서 github.com의 본 계정을 **로그아웃**하거나, **시크릿 창**(`Ctrl + Shift + N`)을 엽니다.
 2. `brzslv`로 로그인 → 오른쪽 위 프로필을 눌러 `brzslv`인지 확인
-
-📸 **[스크린샷]** 프로필 메뉴에 `brzslv`가 보이는 화면 → `images/screenshots/deploy-1-login.png`
 
 ### 13-2. 저장소 만들기
 
@@ -2988,20 +2948,18 @@ Live Server(`http://127.0.0.1:5500`)에서 아래를 모두 확인하세요.
    - "Add a README file" **체크하지 않기** (로컬 README와 충돌 방지)
 3. **Create repository**
 
-📸 **[스크린샷]** Owner가 `brzslv`로 보이는 생성 화면(또는 생성 직후 빈 저장소 화면) → `images/screenshots/deploy-2-repo.png`
-
-### 13-3. 로컬 Git 설정 (이 폴더에서만 brzslv 사용)
+### 13-3. 로컬 Git 설정
 
 VS Code 터미널에서 `portfolio` 폴더 위치인지 확인 후:
 
 ```bash
 git init
-git config user.name "brzslv"
-git config user.email "dongen5631@naver.com"
-git config user.name   # → brzslv 가 출력되는지 확인
+git config user.name "dukimi"
+git config user.email "dongen9222@gmail.com"
+git config user.name   # → dukimi 가 출력되는지 확인
 ```
 
-> 💡 `--global` 없이 설정하면 **이 폴더에서만** brzslv로 커밋되고, 다른 프로젝트의 본 계정 설정은 그대로입니다.
+> 💡 `--global` 없이 설정하면 **이 폴더에서만** dukimi로 커밋되고, 다른 프로젝트의 본 계정 설정은 그대로입니다.
 
 ### 13-4. 원격 저장소 연결 & 업로드
 
@@ -3009,20 +2967,15 @@ git config user.name   # → brzslv 가 출력되는지 확인
 git add .
 git commit -m "feat: 반응형 포트폴리오 웹사이트 완성"
 git branch -M main
-git remote add origin https://brzslv@github.com/brzslv/portfolio.git
+git remote add origin https://github.com/dukimi/Codyssey1-1_portfolio.git
 git push -u origin main
 ```
-
-- 주소에 `brzslv@`를 넣은 이유: PC에 본 계정 로그인 정보가 저장되어 있어도, Git이 **brzslv 계정으로 로그인하라고** 따로 묻게 만들기 위해서입니다.
-- 브라우저 창이 뜨면 **brzslv로 로그인/승인**합니다. 비밀번호를 묻는다면 GitHub 비밀번호가 아니라 **Personal Access Token**을 입력해야 합니다:
-  brzslv로 로그인한 상태에서 Settings → Developer settings → Personal access tokens → Tokens (classic) → Generate new token → `repo` 체크 → 생성된 토큰 복사 → 비밀번호 칸에 붙여넣기
 
 ```bash
 git log -1 --format="%an <%ae>"   # → brzslv <...> 가 출력되면 성공
 git remote -v                      # → brzslv/portfolio.git 확인
 ```
 
-📸 **[스크린샷]** `git push` 성공 메시지 + `git log`/`git remote -v` 결과가 보이는 터미널 → `images/screenshots/deploy-3-push.png`
 
 ### 13-5. GitHub Pages 켜기
 
@@ -3031,15 +2984,10 @@ git remote -v                      # → brzslv/portfolio.git 확인
    - Source: **Deploy from a branch**
    - Branch: **`main`** / **`/ (root)`** → **Save**
 3. 1~3분 기다린 뒤 새로고침 → 상단에 **"Your site is live at `https://brzslv.github.io/portfolio/`"** 표시
-4. (선택) 저장소 메인 화면 오른쪽 **About** ⚙️ → Website에 배포 URL 입력 → 저장소 첫 화면에서 바로 링크가 보임
-
-📸 **[스크린샷]** "Your site is live at ..." 문구가 보이는 Pages 설정 화면 → `images/screenshots/deploy-4-pages.png`
 
 ### 13-6. 배포 사이트 점검
 
-배포 URL을 열고 **[Step 12](#step-12-전체-기능-테스트)의 체크리스트를 다시 한 번** 모두 확인합니다. (특히 이미지 깨짐, API 연동, 다크 모드 유지)
-
-✏️ **[직접 입력]** README 맨 위 [1. 배포 URL & 저장소](#1-배포-url--저장소) 표의 두 주소를 실제 주소로 확인·수정합니다.
+배포 URL을 열고 **[Step 12](#step-12-전체-기능-테스트)의 체크리스트를 다시 한 번** 모두 확인. (특히 이미지 깨짐, API 연동, 다크 모드 유지)
 
 ---
 
@@ -3060,13 +3008,11 @@ git remote -v                      # → brzslv/portfolio.git 확인
 |---|---|---|
 | `desktop-light.png` | 1280 × 800 | 라이트 모드, 맨 위(Hero) |
 | `desktop-dark.png` | 1280 × 800 | 다크 모드, 맨 위(Hero) |
-| `mobile-light.png` | iPhone 12 Pro (390) | 라이트 모드, Hero |
-| `mobile-dark.png` | iPhone 12 Pro (390) | 다크 모드, Projects 섹션 |
-| `mobile-menu.png` | iPhone 12 Pro (390) | 햄버거 메뉴를 연 상태 |
+| `mobile-light.png` | iPhone 16 | 라이트 모드, Hero |
+| `mobile-dark.png` | iPhone 16 | 다크 모드, Projects 섹션 |
+| `mobile-menu.png` | iPhone 16 | 햄버거 메뉴를 연 상태 |
 | `state-loading.png` | 1280 | Network `Slow 3G` → 새로고침 직후 Projects 섹션 |
-| `state-success.png` | 1280 | 필터 버튼 하나(예: JavaScript)를 누른 상태 |
-| `state-error.png` | 1280 | Network `Offline` → 새로고침 → Projects 섹션 |
-| `state-empty.png` | 1280 | Step 12의 빈 상태 테스트 방법 사용 (**로컬에서** 촬영 후 주소 원복) |
+| `state-success.png` | 1280 | 필터 버튼 하나(예: CSS)를 누른 상태 |
 | `form-error.png` | 1280 | 빈 폼 제출 + 이메일 `abc` 입력 상태 |
 | `form-success.png` | 1280 | 정상 제출 후 성공 메시지 |
 | `deploy-1~4-*.png` | - | Step 13에서 캡처한 4장 |
@@ -3083,11 +3029,10 @@ git push
 
 ### 14-4. 📤 제출물 체크
 
-- [ ] GitHub 저장소 URL: ✏️ `https://github.com/brzslv/portfolio`
-- [ ] 배포 사이트 URL: ✏️ `https://brzslv.github.io/portfolio/`
+- [ ] GitHub 저장소 URL: `https://github.com/brzslv/portfolio`
+- [ ] 배포 사이트 URL: `https://brzslv.github.io/portfolio/`
 - [ ] 데스크톱 / 모바일 / 다크모드 스크린샷 (README 2번 섹션에 표시됨)
 - [ ] brzslv 부계정 연결 과정 스크린샷 (README 2-5)
-- [ ] README의 모든 ✏️ / 📸 표시를 채웠다. (`Ctrl + F`로 `✏️`, `📸` 검색해 남은 곳 확인 → 채운 곳의 표시는 지워도 됩니다)
 
 ---
 
@@ -3096,18 +3041,7 @@ git push
 | 증상 | 원인 | 해결 |
 |---|---|---|
 | 섹션 제목·카드가 안 보이고 빈 공간만 있음 | JS 에러로 `.visible`이 안 붙음 | F12 Console의 빨간 에러부터 해결. 대부분 오타나 파일 누락 |
-| Console: `Identifier 'xxx' has already been declared` | 두 JS 파일에 같은 이름의 `const`/`let` | 이 문서 코드를 그대로 썼는지 확인 (각 파일 이름이 겹치지 않게 설계됨) |
-| Console: `initTheme is not defined` | `theme.js`가 비었거나, `<script>` 순서가 다름 | Step 3 `<head>`의 script 순서 확인 (`main.js`가 **마지막**) |
-| CSS가 전혀 적용 안 됨 | 경로 오타 | `<link href="css/style.css">` — 앞에 `/`를 붙이면 GitHub Pages에서 깨짐 (**상대 경로** 유지) |
 | 로컬에선 이미지가 보이는데 배포 후 깨짐 | 파일명 대소문자 불일치 | GitHub Pages는 `Profile.jpg` ≠ `profile.jpg`. 파일명을 소문자로 통일 |
-| 계속 "요청 한도(시간당 60회)를 초과" 에러 | 레이트 리밋 | 1시간 기다리면 자동 해제. 같은 Wi-Fi를 쓰는 사람과 한도를 공유하므로 학교에서 더 빨리 걸릴 수 있음. 휴대폰 핫스팟으로 테스트 가능 |
-| 카드가 하나도 없이 "표시할 프로젝트가 없습니다" | `김동은` 계정의 저장소가 전부 포크이거나 비공개 | 공개 저장소를 만들거나, Step 9 설명대로 포크 제외 줄을 수정 |
-| `git push` 시 `Permission to brzslv/portfolio.git denied to 김동은` | PC에 저장된 **본 계정** 로그인 정보로 push 시도 | `git remote set-url origin https://brzslv@github.com/brzslv/portfolio.git` 후 다시 push. 그래도 안 되면 Windows: 제어판 → 자격 증명 관리자 → Windows 자격 증명 → `git:https://github.com` 삭제 / macOS: 키체인 접근 → `github.com` 삭제 |
-| push 시 비밀번호가 틀렸다고 함 | GitHub는 비밀번호 대신 토큰 사용 | Step 13-4의 Personal Access Token 발급 방법 참고 |
-| Pages 주소가 404 | 배포 대기 중 / 설정 누락 / `index.html` 위치 | 3분 기다리기, Settings → Pages 설정 재확인, `index.html`이 저장소 **최상위**에 있는지 확인 (portfolio 폴더째로 올리면 안 됨) |
-| 다크 모드가 새로고침하면 풀림 | `localStorage` 저장 실패 | 시크릿 창은 창을 닫으면 저장값이 지워짐. 일반 창에서 확인 |
-| 새로고침 순간 아주 잠깐 흰 화면이 깜빡임 (다크 모드) | `defer` 스크립트는 HTML 파싱 후 실행되므로 | 과제 규칙(`defer` 연결)을 지키기 위한 정상 동작 |
-| 기술 스택 아이콘이 안 보임 | CDN(jsdelivr) 접속 차단된 네트워크 | 다른 네트워크에서 확인. 텍스트와 `alt`는 그대로 표시되므로 기능에는 문제 없음 |
 
 ---
 
