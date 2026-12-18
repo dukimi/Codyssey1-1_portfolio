@@ -461,7 +461,7 @@ touch index.html css/style.css js/{theme,navigation,scroll,typing,projects,form,
 
 ### 2-3. 프로필 사진 — `images/profile.jpg`
 
-✏️ **[직접 입력]** 본인 프로필 사진을 `images/profile.jpg`라는 **정확한 이름(소문자, 확장자 `.jpg`)** 으로 저장하세요.
+프로필 사진을 `images/profile.jpg`로 저장하였음.
 
 - 정사각형이 아니어도 CSS(`aspect-ratio: 1/1; object-fit: cover`)가 정사각형으로 잘라 줍니다.
 - `.png`라면 이름을 바꾸지 말고 HTML의 `src="images/profile.jpg"`를 `profile.png`로 수정하세요.
@@ -487,7 +487,7 @@ touch index.html css/style.css js/{theme,navigation,scroll,typing,projects,form,
   <!-- 파비콘: 로고 이미지를 그대로 사용 -->
   <link rel="icon" href="images/logo-mark.svg" type="image/svg+xml">
 
-  <!-- 웹폰트: Pretendard (코디세이 사이트처럼 굵고 깔끔한 한글 폰트) -->
+  <!-- 웹폰트: Pretendard (굵고 깔끔한 한글 폰트) -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 
   <!-- 외부 스타일시트 연결 -->
@@ -3025,7 +3025,7 @@ git commit -m "docs: README 스크린샷 및 배포 URL 추가"
 git push
 ```
 
-1~2분 뒤 github.com/brzslv/portfolio 첫 화면의 README에 스크린샷이 모두 보이면 완료입니다.
+1~2분 뒤 github.com/brzslv/portfolio 첫 화면의 README에 스크린샷이 모두 보이면 완료.
 
 ### 14-4. 📤 제출물 체크
 
