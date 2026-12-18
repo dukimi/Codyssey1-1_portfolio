@@ -2999,7 +2999,7 @@ git remote -v                      # → brzslv/portfolio.git 확인
 2. F12 → `Ctrl + Shift + M`(디바이스 툴바) → 상단에서 크기 선택
 3. `Ctrl + Shift + P` → `screenshot` 입력 →
    - **Capture screenshot**: 지금 보이는 화면만
-   - **Capture full size screenshot**: 페이지 전체 (⚠️ 등장 애니메이션 때문에 아래쪽이 비어 보이면, 먼저 페이지 끝까지 한 번 스크롤한 뒤 캡처)
+   - **Capture full size screenshot**: 페이지 전체
 4. 다운로드된 파일 이름을 아래 표대로 바꿔 `images/screenshots/`에 넣습니다.
 
 ### 14-2. 📸 캡처 목록
